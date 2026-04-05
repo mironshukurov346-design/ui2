@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — АРТ Праздник</title>
+  <link rel="stylesheet" href="./css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════ HEADER ══════════════════════════════════ -->
+
+  <header class="header">
+    <div class="container">
+      <div class="header__in">
+        <a href="index.html" class="logo">
+          <img src="./img/logo.svg" alt="">
+        </a>
+        <nav class="nav">
+          <a href="index.html#directions" class="nav__a">Направления</a>
+          <a href="about.html" class="nav__a">О нас</a>
+          <a href="contact.html" class="nav__a">Контакты</a>
+        </nav>
+        <div class="header__right">
+          <a href="tel:+79036665469" class="header__phone">+7-903-666-54-69</a>
+          <div class="soc-row">
+            <a href="#" class="soc">
+              <img src="./img/tg.svg" alt="Telegram">
+            </a>
+            <a href="#" class="soc">
+              <img src="./img/vk.svg" alt="VK">
+            </a>
+            <a href="#" class="soc">
+              <img src="./img/wapp.svg" alt="WhatsApp">
+            </a>
+          </div>
+        </div>
+        <button class="burger" aria-label="Меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrapper">
+    <section class="sample-program">
+      <img src="./img/about/h1.png" alt="" class="reviews__title">
+      <img src="./img/about/bg1.png" alt="" class="sample-program_img">
+    </section>
+
+    <!-- ══════════════════════════════════ SAMPLE-PROGRAM 2 ══════════════════════════════════ -->
+
+    <section class="sample-program">
+      <img 
+        src="./img/about/h2.png" 
+        alt="" 
+        class="sample-program__title" 
+        style="width: 350px; height: auto;"
+        onload="this.style.width = window.innerWidth < 800 ? '200px' : '350px'; window.addEventListener('resize', () => this.style.width = window.innerWidth < 800 ? '200px' : '350px');"
+      >
+      <img src="./img/about/bg2.png" alt="" class="sample-program_img">
+    </section>
+    
+    <!-- ══════════════════════════════════ SAMPLE-PROGRAM 3 ══════════════════════════════════ -->
+
+    <section class="sample-program">
+      <img 
+        src="./img/about/h3.png" 
+        alt="" 
+        class="sample-program__title" 
+        style="width: 350px; height: auto;"
+        onload="this.style.width = window.innerWidth < 800 ? '200px' : '350px'; window.addEventListener('resize', () => this.style.width = window.innerWidth < 800 ? '200px' : '350px');"
+      >
+      <img src="./img/about/bg3.png" alt="" class="sample-program_img">
+    </section>
+    
+    <!-- ══════════════════════════════════ SAMPLE-PROGRAM 4 ══════════════════════════════════ -->
+
+    <section class="sample-program">
+      <img 
+        src="./img/about/h4.png" 
+        alt="" 
+        class="sample-program__title" 
+        style="width: 350px; height: auto;"
+        onload="this.style.width = window.innerWidth < 800 ? '200px' : '350px'; window.addEventListener('resize', () => this.style.width = window.innerWidth < 800 ? '200px' : '350px');"
+      >
+      <img src="./img/about/bg4.png" alt="" class="sample-program_img">
+    </section>
+    
+    <!-- ══════════════════════════════════ REVIEWS-Slider 1 ══════════════════════════════════ -->
+
+    <section class="reviews-slider">
+      <div class="container">
+        <img src="./img/about/holidays-spent.png" alt="" class="reviews__title reviews__title--bd">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide review-slide">
+              <img src="./img/about/11.png" alt="" class="review-slide__img">
+            </div>
+            <div class="swiper-slide review-slide">
+              <img src="./img/about/12.png" alt="" class="review-slide__img">
+            </div>
+            <div class="swiper-slide review-slide">
+              <img src="./img/about/13.png" alt="" class="review-slide__img">
+            </div>
+            <div class="swiper-slide review-slide">
+              <img src="./img/about/11.png" alt="" class="review-slide__img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════ REVIEWS-Slider 2 ══════════════════════════════════ -->
+
+    <section class="reviews-slider" style="margin-top: 100px;">
+      <div class="container">
+        <img src="./img/about/h5.png" alt="" class="reviews__title">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            {% for review in reviews %}
+            <div class="swiper-slide review-slide">
+              <img src="{{ review.image.url }}" alt="Отзыв" class="review-slide__img">
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════ FOOTER ══════════════════════════════════ -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__top">
+
+          <a href="./index.html" class="logo logo--w">
+            <img src="./img/footer-logo.png" alt="">
+          </a>
+
+          <nav class="footer__nav">
+            <a href="./birthday.html">Дни рождения</a>
+            <a href="./vipusknoy.html">Выпускные</a>
+            <a href="./school.html">Школьникам</a>
+            <a href="./corporate.html">Корпоративы</a>
+            <a href="./about.html">О нас</a>
+            <a href="./contact.html">Контакты</a>
+            <span class="footer__nav-break"></span>
+            <a href="./m-class.html">Мастер-классы</a>
+            <a href="./vr.html">VR-уроки</a>
+            <a href="./corporate.html">Корпоративы</a>
+            <a href="./excursions.html">Экскурсии</a>
+          </nav>
+
+          <div class="footer__contacts">
+            <a href="tel:+79036665469" class="footer__phone">+7-903-666-54-69</a>
+            <div class="soc-row">
+              <a href="#" class="soc"><img src="./img/footer-tg.svg" alt=""></a>
+              <a href="#" class="soc"><img src="./img/footer-vk.svg" alt=""></a>
+              <a href="#" class="soc"><img src="./img/footer-wp.svg" alt=""></a>
+            </div>
+          </div>
+
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2015–2026 Студия АРТ Праздник</p>
+          <a href="#" class="footer__policy">Политика конфиденциальности</a>
+          <a href="#" class="footer__policy">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./js/swiper-bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

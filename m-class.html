@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мастер-классы — АРТ Праздник</title>
+  <link rel="stylesheet" href="./css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════ HEADER ══════════════════════════════════ -->
+
+  <header class="header">
+    <div class="container">
+      <div class="header__in">
+        <a href="./index.html" class="logo">
+          <img src="./img/лого арт премиум пнг 1.svg" alt="">
+        </a>
+        <nav class="nav">
+          <a href="./index.html#directions" class="nav__a">Направления</a>
+          <a href="./about.html" class="nav__a">О нас</a>
+          <a href="./contact.html" class="nav__a">Контакты</a>
+        </nav>
+        <div class="header__right">
+          <a href="tel:+79036665469" class="header__phone">+7-903-666-54-69</a>
+          <div class="soc-row">
+            <a href="#" class="soc">
+              <img src="./img/tg.svg" alt="Telegram">
+            </a>
+            <a href="#" class="soc">
+              <img src="./img/vk.svg" alt="VK">
+            </a>
+            <a href="#" class="soc">
+              <img src="./img/wapp.svg" alt="WhatsApp">
+            </a>
+          </div>
+        </div>
+        <button class="burger" aria-label="Меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════ HERO ══════════════════════════════════ -->
+  <div class="wrapper">
+    <section class="hero hero--bd">
+      <div class="container">
+        <div class="hero__in">
+          <img src="./img/m-class/h1.png" alt="" class="hero__title hero__title--bd">
+          
+          <!-- ДОБАВЛЕННОЕ ИЗОБРАЖЕНИЕ -->
+          <div class="hero__image-bottom" style="margin-bottom: 50px;">
+            <img src="./img/m-class/bg-1.png" alt="" style="max-width: 100%; height: auto; display: block;">
+          </div>
+          <!-- КОНЕЦ ДОБАВЛЕННОГО -->
+
+          <div class="hero__photo"></div>
+        </div>
+      </div>
+    </section>
+    <style>
+      /* Эти стили работают только на экранах шире 1200px */
+      @media (min-width: 1200px) {
+        /* Убираем лишнюю высоту у hero__in */
+        .hero--bd .hero__in {
+          padding-bottom: 0 !important;
+          margin-bottom: -200px !important;  /* отрицательный отступ уменьшает высоту */
+        }
+        
+        /* Увеличиваем отступ снизу у секции */
+        .hero--bd {
+          height: auto;
+        }
+        
+        /* Если hero__photo занимает место, скрываем его */
+        .hero--bd .hero__photo {
+          display: none;
+        }
+        
+        /* Убираем возможные лишние отступы у container */
+        .hero--bd .container {
+          padding-bottom: 0;
+        }
+      }
+      
+      /* Опционально: для экранов меньше 1200px можно добавить другие значения */
+      @media (max-width: 1199px) {
+        .hero--bd .hero__in {
+          margin-bottom: -100px !important;  /* меньшее смещение для планшетов */
+        }
+      }
+    </style>
+
+    <!-- ══════════════════════════════════ FORMATS ══════════════════════════════════ -->
+
+    <section class="formats">
+      <div class="container">
+        <div class="formats__in">
+          <img src="./img/m-class/h1-2.png" alt="Форматы мастер-классов" class="formats__title">
+          <div class="formats__grid">
+
+            <div class="formats__card">
+              <div class="formats__img-wrap">
+                <img src="./img/m-class/1.png" alt="Для школьников" class="formats__img">
+              </div>
+              <h3 class="formats__card-title">ДЛЯ ШКОЛЬНИКОВ И ЛАГЕРЕЙ</h3>
+              <p class="formats__card-text">23 вида творческих занятий и 5 видов - кулинарных для школьников с 1 по 7 классы, народные и современные направления, профессиональные мастера и художники</p>
+              <a href="#form" class="formats__btn">Заказать</a>
+            </div>
+
+            <div class="formats__card">
+              <div class="formats__img-wrap">
+                <img src="./img/m-class/2.png" alt="Корпоративные" class="formats__img">
+              </div>
+              <h3 class="formats__card-title">КОРПОРАТИВНЫЕ МАСТЕР-КЛАССЫ</h3>
+              <p class="formats__card-text">для компаний от 10 до 300 человек, творческие тимбилдинги, сувениры к тематическим праздникам, 44 вида творческих занятий и 8 видов кулинарии, выезд по всей Ярославской области</p>
+              <a href="#form" class="formats__btn">Заказать</a>
+            </div>
+
+            <div class="formats__card">
+              <div class="formats__img-wrap">
+                <img src="./img/m-class/3.png" alt="Семейные" class="formats__img">
+              </div>
+              <h3 class="formats__card-title">СЕМЕЙНЫЕ МАСТЕР-КЛАССЫ</h3>
+              <p class="formats__card-text">создание общего семейного шедевра (мама+ребенок), (жена+муж) в студии АРТ Премиум или у вас дома, более 50 видов творчества по расписанию или под заказ</p>
+              <a href="#form" class="formats__btn">Заказать</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ══════════════════════════════════ SAMPLE-PROGRAM ══════════════════════════════════ -->
+
+    <section class="sample-program">
+      <img src="./img/m-class/h1-3.png" alt="" class="sample-program__title">
+      <img src="./img/m-class/bg-2.png" alt="" class="sample-program_img">
+    </section>
+    
+    <!-- ══════════════════════════════════ SAMPLE-PROGRAM 2 ══════════════════════════════════ -->
+
+    <section class="sample-program">
+      <img 
+        src="./img/m-class/h14.png" 
+        alt="" 
+        class="sample-program__title" 
+        style="width: 350px; height: auto;"
+        onload="this.style.width = window.innerWidth < 800 ? '200px' : '350px'; window.addEventListener('resize', () => this.style.width = window.innerWidth < 800 ? '200px' : '350px');"
+      >
+      <img src="./img/m-class/bg4.png" alt="" class="sample-program_img">
+    </section>
+    
+    <!-- ══════════════════════════════════ FORM ══════════════════════════════════ -->
+
+    <section class="form-section" id="form">
+      <div class="container">
+        <div class="form-section__in">
+          <div class="form-section__left">
+            <img src="./img/form-title.png" alt="" class="form-title">
+            <div class="form-section__photo">
+              <img src="./img/m-class/man.png" alt="">
+            </div>
+          </div>
+          <div class="form-section__right">
+            <div class="form-card">
+              <h3 class="form-card__title">ОСТАВЬТЕ ЗАЯВКУ</h3>
+              <form class="form-card__form" method="post" action="./submit_application.html">
+                <div class="form-group">
+                  <label for="name">Ваше имя</label>
+                  <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Ваш номер телефона*</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" value="+7" required
+                    pattern="\+7\d{10}" title="Введите номер полностью: 11 цифр, начиная с +7">
+                </div>
+                <div class="form-group">
+                  <label for="comment">Ваш комментарий</label>
+                  <textarea id="comment" name="comment" placeholder="Ваш комментарий"></textarea>
+                </div>
+                <div class="form-checkbox">
+                  <input type="checkbox" id="privacy" name="privacy" required>
+                  <label for="privacy">Нажимая на кнопку «Отправить», подтверждаю своё согласие на обработку
+                    персональных данных и Положение о политике конфиденциальности</label>
+                </div>
+                <button type="submit" class="form-submit">ОТПРАВИТЬ</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════ FOOTER ══════════════════════════════════ -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__top">
+
+          <a href="./index.html" class="logo logo--w">
+            <img src="./img/footer-logo.png" alt="">
+          </a>
+
+          <nav class="footer__nav">
+            <a href="./birthday.html">Дни рождения</a>
+            <a href="./vipusknoy.html">Выпускные</a>
+            <a href="./school.html">Школьникам</a>
+            <a href="./corporate.html">Корпоративы</a>
+            <a href="./about.html">О нас</a>
+            <a href="./contact.html">Контакты</a>
+            <span class="footer__nav-break"></span>
+            <a href="./m-class.html">Мастер-классы</a>
+            <a href="./vr.html">VR-уроки</a>
+            <a href="./corporate.html">Корпоративы</a>
+            <a href="./excursions.html">Экскурсии</a>
+          </nav>
+
+          <div class="footer__contacts">
+            <a href="tel:+79036665469" class="footer__phone">+7-903-666-54-69</a>
+            <div class="soc-row">
+              <a href="#" class="soc"><img src="./img/footer-tg.svg" alt=""></a>
+              <a href="#" class="soc"><img src="./img/footer-vk.svg" alt=""></a>
+              <a href="#" class="soc"><img src="./img/footer-wp.svg" alt=""></a>
+            </div>
+          </div>
+
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2015–2026 Студия АРТ Праздник</p>
+          <a href="#" class="footer__policy">Политика конфиденциальности</a>
+          <a href="#" class="footer__policy">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./js/swiper-bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
